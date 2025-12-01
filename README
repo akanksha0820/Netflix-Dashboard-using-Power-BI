@@ -1,0 +1,23 @@
+📊 Netflix Dashboard in Power BI 🎬
+✨ Overview
+
+This repository contains a Power BI dashboard analyzing Netflix shows and movies.
+You can explore:
+🎯 Total number of shows and movies
+📂 Shows by genre
+📈 Shows added over time
+⭐ Top-rated shows
+
+Built using a CSV dataset of Netflix content and Power BI Desktop.
+
+🗂 Dataset
+
+Source: Netflix Movies and TV Shows Dataset
+
+Columns include: Title, Director, Cast, Country, DateAdded, ReleaseYear, Rating, Duration, Genre
+
+📁 Files in this Repository
+File	Description
+Netflix_Shows.csv	Dataset containing Netflix shows and movies
+Netflix_Dashboard.pbix	Power BI Desktop dashboard file
+dashboard.png	Screenshot of the dashboard
